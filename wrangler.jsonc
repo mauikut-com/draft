@@ -3,7 +3,7 @@
   "name": "sites",
   "main": "worker.js",
   // Copy from dashboard: Worker > Settings > Runtime > Compatibility date.
-  "compatibility_date": "2026-12-24",
+  "compatibility_date": "2026-11-24",
 
   // Routes: wrangler only touches routes declared here. Leaving them out keeps
   // whatever is attached in the dashboard. Once you know which one it is,
