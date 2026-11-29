@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sites",
+  "main": "worker.js",
+  // Copy from dashboard: Worker > Settings > Runtime > Compatibility date.
+  "compatibility_date": "2026-12-24",
+
+  // Routes: wrangler only touches routes declared here. Leaving them out keeps
+  // whatever is attached in the dashboard. Once you know which one it is,
+  // declare it here so the repo is the source of truth:
+  // "routes": [{ "pattern": "mauikut.com", "custom_domain": true }],
+  // or: "routes": [{ "pattern": "mauikut.com/*", "zone_name": "mauikut.com" }],
+
+  // Match the dashboard's workers.dev toggle (Settings > Domains & Routes).
+  "workers_dev": false,
+  "preview_urls": false
+}
