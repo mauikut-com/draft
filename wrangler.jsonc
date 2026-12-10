@@ -5,6 +5,8 @@
   // Copy from dashboard: Worker > Settings > Runtime > Compatibility date.
   "compatibility_date": "2026-11-24",
 
+  "d1_databases": [ { "binding": "DB", "database_name": "mkt-db", "database_id": "eac3a317-b0e6-4d46-88f8-c05ad1d3a18e" } ],
+
   // Routes: wrangler only touches routes declared here. Leaving them out keeps
   // whatever is attached in the dashboard. Once you know which one it is,
   // declare it here so the repo is the source of truth:
